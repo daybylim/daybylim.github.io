@@ -6,6 +6,19 @@
   <meta name="description" content="임근홍(Ethan)의 데이터 분석 및 AX/PI 포트폴리오">
   <title>임근홍 Ethan | 데이터 분석 · AX/PI</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .yield-case { margin-top: .9rem; }
+    .yield-case summary { width: fit-content; color: var(--accent); font-weight: 700; cursor: pointer; }
+    .yield-case summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .yield-flow { list-style: none; border-inline-start: 2px solid var(--border); padding-inline-start: 1rem; margin: 1rem 0 1.25rem .3rem; }
+    .yield-flow li { position: relative; margin-block: .8rem; }
+    .yield-flow li::before { content: ""; position: absolute; top: .58em; inset-inline-start: -1.32rem; width: .55rem; height: .55rem; border-radius: 50%; background: var(--accent); }
+    .yield-flow strong, .yield-flow span { display: block; }
+    .yield-flow span, .yield-metrics dt { color: var(--muted); }
+    .yield-metrics { display: flex; flex-wrap: wrap; gap: .65rem; margin: 0; }
+    .yield-metrics div { flex: 1 1 8rem; padding: .65rem .8rem; border: 1px solid var(--border); border-radius: .45rem; }
+    .yield-metrics dd { margin: 0; color: var(--accent); font-size: 1.4rem; font-weight: 700; }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">본문으로 이동</a>
@@ -77,6 +90,19 @@
           <p class="category">데이터 분석 · 자동화</p>
           <h3>AI 수율 자동 분석 시스템</h3>
           <p>2022~2025</p>
+          <details class="yield-case" id="yield-case">
+            <summary>상세 보기</summary>
+            <ol class="yield-flow" aria-label="수율 자동 분석의 문제, 해결 방안, 핵심 접근, 결과">
+              <li><strong>문제</strong><span>다품종 소량 생산 환경에서 한정된 수율 엔지니어가 모든 제품을 분석하기 어려웠습니다.</span></li>
+              <li><strong>해결 방안</strong><span>AI 수율 분석 시스템으로 적은 인원의 엔지니어가 여러 제품의 수율을 관리할 수 있도록 했습니다.</span></li>
+              <li><strong>핵심 접근</strong><span>수율 엔지니어의 분석·판단 방식을 머신러닝에 반영해 적중률(Hit Ratio)과 커버리지를 높였습니다.</span></li>
+              <li><strong>결과</strong><span>엔지니어 분석 건과 비교해 커버리지와 정합성을 확인했습니다.</span></li>
+            </ol>
+            <dl class="yield-metrics">
+              <div><dt>분석 건 커버리지</dt><dd>약 90%</dd></div>
+              <div><dt>정합성</dt><dd>80%</dd></div>
+            </dl>
+          </details>
         </article>
         <article class="card project">
           <p class="category">AX / PI · 챗봇</p>
